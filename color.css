@@ -1,0 +1,102 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Roboto' ,sans-serif;
+}
+.main_box{
+    background-image:url("photo.jpg");
+    height:100vh;
+    background-size: cover;
+}
+.btn_one{
+    color:white;
+    font-size:25px;
+    line-height:70px;
+    font-weight: 700;
+    position : absolute;
+    left :16px;
+    
+}
+.sidebar_menu{
+    background-color: rgba(81, 81, 77, 0.1);
+    left:-600px;
+    width:350px;
+    height:100vh;
+    position:fixed;
+    box-shadow: 0 0 6px rgba(173, 173, 171, 0.5);
+    transition: all 0.3s linear;
+}
+.sidebar_menu .logo{
+    position: absolute;
+    width:100%;
+    line-height: 65px;
+    height:60px;
+}
+.sidebar_menu .logo a{
+    position: absolute;
+    left:70px;
+    color:white;
+    text-decoration: none;
+    font-size: 30px;
+    font-weight: 500;
+}
+.sidebar_menu .btn_two{
+    color:rgb(112, 108, 108);
+    position:absolute;
+    left:315px;
+    font-size: 25px;
+    line-height: 70px;
+}
+.sidebar_menu .menu {
+    position:absolute;
+    width:100%;
+    top:80px;
+}
+.sidebar_menu .menu li{
+    margin-top:20px;
+    padding:20px 20px;
+}
+.sidebar_menu .menu i,a{
+    text-decoration: none;
+    color:white;
+    font-size: 20px;
+    margin-right: 10px;
+
+}
+.sidebar_menu .social_media{
+    position: absolute;
+    left:25%;
+    bottom:35px;
+}
+.sidebar_menu .social_media i{
+    color:rgb(207, 198, 198);
+    opacity:0.5;
+    margin-right: 20px;
+}
+#check{
+    display:none;
+}
+
+.sidebar_menu .menu li:hover{
+    box-shadow: 0 0 6px rgba(173, 173, 171, 0.5);
+}
+.btn_one:hover{
+    font-size: 27px;
+}
+.btn_two:hover{
+    font-size:28px;
+}
+.social_media i:hover{
+    opacity: 1;
+    color:white;
+    transform: scale(1.5);
+}
+#check:checked ~.sidebar_menu{
+    left:0px;
+}
+#check:checked ~.btn_one{
+    display:none;
+}
+.sidebar_menu .logo:hover{
+    box-shadow: 0 0 6px rgba(173, 173, 171, 0.5);
+}
